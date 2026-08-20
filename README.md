@@ -10,14 +10,16 @@ Jelly Bean switches are often deployed in sets — e.g. wired to different sound
 
 All covers share the same footprint and are sized to fit over the Jelly Bean's actuator cap:
 
-| Dimension | Value |
-|---|---|
-| Inner (fit) diameter | 63.4 mm |
-| Undercut | None — straight pull, no retention lip |
-| Outer diameter | 68.4 mm |
-| Overall height | ~16 mm (varies slightly by texture relief) |
+| Dimension | Value | Approx. |
+|---|---|---|
+| Inner (fit) diameter | 63.4 mm | 2.50 in |
+| Undercut | None — straight pull, no retention lip | |
+| Outer diameter | 68.4 mm | 2.69 in |
+| Overall height | ~16 mm (varies slightly by texture relief) | 0.63 in |
 
-63.4 mm was arrived at by physically test-fitting several candidate diameters against a real switch: 63.4 mm was snug, while 63.8 mm and above were all too loose. That testing was done on a Bambu Lab A1 mini, 0.4 mm nozzle, PLA. It is a calibrated value, not a theoretical one — **if you print on a different printer, nozzle, or material, re-check the fit before trusting it.**
+**Millimetres are the authoritative values.** The inch column is for getting a feel for the size only — don't design to it. The fit diameter in particular is a calibrated value with a narrow window: 63.4 mm was snug against a real switch while 63.8 mm and above were all too loose, and that whole 0.4 mm window is under 0.02 in. Rounding the fit diameter to 2½ in will not give you a working part.
+
+That testing was done on a Bambu Lab A1 mini, 0.4 mm nozzle, PLA. The value is calibrated, not theoretical — **if you print on a different printer, nozzle, or material, re-check the fit before trusting it.**
 
 ## Models
 
