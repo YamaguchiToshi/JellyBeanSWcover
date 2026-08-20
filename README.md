@@ -2,6 +2,10 @@
 
 3D-printable covers for the [AbleNet Jelly Bean](https://www.ablenetinc.com/jelly-bean) accessibility switch. Each cover adds a distinct raised tactile texture to the top of the switch, so a user who relies on touch (or who has low/no vision) can tell two Jelly Bean switches apart without looking — a physical "Tangible Symbol" bonded to that switch's function.
 
+![Orange 3D-printed covers with AbleNet Jelly Bean switches. Two switches wear covers carrying raised symbols; an uncovered blue switch sits beside them for comparison; three loose covers in front show dot, parallel-rib, and grid textures.](images/covers_on_switches.jpg)
+
+*Printed covers in PLA, fitted to Jelly Bean switches alongside an uncovered switch.*
+
 ## Why
 
 Jelly Bean switches are often deployed in sets — e.g. wired to different sounds, messages, or steps in an activity. Out of the box, every switch looks and feels identical, so a non-visual user has no way to know which switch does what. Snapping one of these textured covers onto each switch gives every switch a unique, consistent tactile identity that can be paired with its function (for example: ribs = "next," cross = "stop," dots = "music").
@@ -44,6 +48,10 @@ None of these STLs include modeled/embedded print supports — each file is only
 - After printing, remove the tree supports through the opening with needle-nose pliers, and check for leftover burrs or support fragments — especially on the tactile face — before fitting the cover to a switch.
 
 Modeled supports were tried and abandoned: printing with no supports let the internal ceiling sag, and three hand-modeled breakaway pillars removed cleanly but did not provide enough support density. Slicer-generated tree supports printed reliably and peel out easily, so the STLs carry only the finished shape.
+
+![Close-up of two printed covers, one with parallel ribs and one with a coarse grid, lit from the side so the fine horizontal layer lines of the FDM print are visible across the whole surface.](images/texture_detail.jpg)
+
+*The patterns are deliberately coarse. FDM layer lines are clearly perceptible to a fingertip, so a tactile feature has to be large enough to read over that background texture — subtle patterns would be lost in it.*
 
 ## Use
 
