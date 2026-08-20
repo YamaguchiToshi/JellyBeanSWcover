@@ -1,0 +1,13 @@
+# Working documents — kept locally, not published for now.
+deep-research-report-*.md
+DESIGN_NOTES.md
+TANGIBLE_SYMBOL_GUIDELINES.md
+
+# Slicer output
+*.gcode
+*.gcode.3mf
+*.bgcode
+
+# macOS
+.DS_Store
+._*
