@@ -58,3 +58,22 @@ Modeled supports were tried and abandoned: printing with no supports let the int
 1. Slice and print the covers you need, one pattern per switch.
 2. Fit each cover over the top of a Jelly Bean switch's actuator cap (63.4 mm recess).
 3. Assign each pattern a consistent meaning across your switches so it can be learned and recognized by touch.
+
+Before putting a cover into real use, check that it does not interfere with how the switch works: it should not increase the force needed to activate the switch, and it should not come loose in use.
+
+## License
+
+Copyright © 2026 Toshimitsu Yamaguchi
+
+Licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You are free to share and adapt this work, including commercially, provided you give appropriate credit. See [`LICENSE`](./LICENSE) for the full terms.
+
+Suggested attribution:
+
+> Jelly Bean Switch Tangible Symbol Covers by Toshimitsu Yamaguchi, licensed under CC BY 4.0.
+> https://github.com/YamaguchiToshi/JellyBeanSWcover
+
+If you adapt these covers — new patterns, a re-calibrated fit diameter, a different printer profile — sharing what you learned is welcome but not required.
+
+This work is provided without warranty of any kind, as set out in the license.
+
+**Jelly Bean® is a trademark of AbleNet, Inc.** This is an independent, unofficial accessory. It is not affiliated with, endorsed by, or supported by AbleNet, and using it may affect any warranty on your switch.
